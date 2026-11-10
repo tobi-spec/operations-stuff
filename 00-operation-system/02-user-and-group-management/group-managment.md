@@ -36,3 +36,8 @@ remove user from group
 ``
 sudo gpasswd -d testuser testgroup
 ``
+
+add to sudo group
+``
+sudo usermod -aG sudo USERNAME
+``
