@@ -48,3 +48,8 @@ change to user
 ``
 sudo su - testuser
 ``
+
+set shell for user (for example /bin/bash)
+``
+chsh
+``
