@@ -74,3 +74,8 @@ searches every printed line from ls
 ``
 ls -laR | grep (part of file name)
 ``
+
+what is the linux
+``
+cat /etc/os-release
+``
